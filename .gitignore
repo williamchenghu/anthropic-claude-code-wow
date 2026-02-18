@@ -1,0 +1,9 @@
+CLAUDE.local.md
+.claude/activity.log
+.sisyphus/
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
